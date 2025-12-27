@@ -1,0 +1,17 @@
+{
+    "name": "roblox-admin-bot",
+    "version": "1.0.0",
+    "description": "Discord bot for Roblox game administration",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "discord.js": "^14.14.1",
+        "dotenv": "^17.2.3",
+        "express": "^4.18.2"
+    },
+    "engines": {
+        "node": "18.x"
+    }
+}
